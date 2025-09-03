@@ -1,0 +1,7 @@
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|1| 8/25/25  | talked with potential teammates  | IC  | 20  |
+|1| 8/26/25  | brainstormed potential avenues for the project. strongly leaned towards game design | OC | 50 |
+|1| 8/27/25  | finalized team and began groupthink, settled on making a game  | IC| 40 |
+|1| 8/29/25 | started abstract, planned prospective scope of project  | IC  | 35 |
+|1| 9/2/25 | finished abstract, finalized a key set of focus ideas  | OC  | 35 |
