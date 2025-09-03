@@ -5,3 +5,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 8/27/25  | finalized team and began groupthink, settled on making a game  | IC| 40 |
 |1| 8/29/25 | started abstract, planned prospective scope of project  | IC  | 35 |
 |1| 9/2/25 | finished abstract, finalized a key set of focus ideas  | OC  | 35 |
+
+Week 2: 
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+|1| 9/3/25 | discussed abstract with other team, linked team and repo | OC | 35 |
+
