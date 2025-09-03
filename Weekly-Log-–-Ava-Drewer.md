@@ -6,4 +6,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 8/29/25 | finalized the goal, purpose, and type of game we want to make. started rough drafting/outlining  | IC  | 35 |
 |1| 8/31/25 | added/brainstormed some potential specific game ideas: "Crossword/trivia that pertains to only Villanova computer science students (thought about scope -> games for various universities? | OC | 25 |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|2| 9/03/25  | stand up w/partner teams  | IC  | 5  |
+|2| 9/03/25  | github house keeping w/team + future planning  | IC | 30 |
+
 
