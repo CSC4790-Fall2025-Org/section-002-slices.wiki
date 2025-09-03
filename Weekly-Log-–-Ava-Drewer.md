@@ -1,0 +1,9 @@
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|1| 8/25/25  | spoke with potential teammates  | IC  | 20  |
+|1| 8/26/25  | researched potential ideas/areas of interest (Cyber, Game, or productivity app)  | OC | 40 |
+|1| 8/27/25  | formed a final group, decided to create a game tgth, combined some rough ideas | IC| 40 |
+|1| 8/29/25 | finalized the goal, purpose, and type of game we want to make. started rough drafting/outlining  | IC  | 35 |
+|1| 8/31/25 | added/brainstormed some potential specific game ideas: "Crossword/trivia that pertains to only Villanova computer science students (thought about scope -> games for various universities? | OC | 25 |
+
+
