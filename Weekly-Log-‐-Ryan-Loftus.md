@@ -8,6 +8,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 
 Week 2: 
 
-Sprint| Date | Task Description | IC / OC | Time Spent (min)|
-|1| 9/3/25 | discussed abstract with other team, linked team and repo | OC | 35 |
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|2| 9/3/25 | discussed abstract with other team, linked team and repo | OC | 35 |
 
