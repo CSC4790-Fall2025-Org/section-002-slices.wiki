@@ -11,5 +11,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/03/25  | stand up w/partner teams  | IC  | 5  |
 |2| 9/03/25  | github house keeping w/team + future planning (Identified roles, individual tasks, and marketing/branding)  | IC | 30 |
 |2| 9/05/25  | virtually met with team for updates and continued to work on individual tasks  | OC | 40
+|2| 9/06/25  | created our teams Figma Project and shared with everyone. started basic layout for groundwork  | OC | 25
 
 
