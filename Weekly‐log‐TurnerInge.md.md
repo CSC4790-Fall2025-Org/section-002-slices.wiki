@@ -10,3 +10,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/3/2025 | Spoke with buddy teams about abstracts| IC | 5|
 |2| 9/3/2025 | linked project/team/repo together| IC | 5|
 |2| 9/3/2025 | began backlog for sprint 2| IC | 25|
+|2| 9/5/2025 | Virtually met with team for updates and continued to work on individual tasks| OC | 40|
