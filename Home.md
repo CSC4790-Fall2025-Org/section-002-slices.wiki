@@ -1,1 +1,1 @@
-Welcome to the section-002-Game wiki!
+Welcome to the section-002-Slices wiki!
