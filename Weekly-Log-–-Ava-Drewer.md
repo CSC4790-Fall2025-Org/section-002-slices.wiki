@@ -13,4 +13,13 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/05/25  | virtually met with team for updates and continued to work on individual tasks  | OC | 40
 |2| 9/06/25  | created our teams Figma Project and shared with everyone. started basic layout for groundwork  | OC | 25
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|3| 9/08/25  | stand up w/team: touched based about tasks and week#3 sprint goals  | IC  | 15  |
+|3| 9/08/25  | updated Dr. O  | IC  | 5 |
+|3| 9/08/25  | updated kanban, wiki, and demo presentation for next monday  | IC  | 30  |
+
+
+
+
 
