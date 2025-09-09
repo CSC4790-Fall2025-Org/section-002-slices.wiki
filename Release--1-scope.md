@@ -1,1 +1,1 @@
-.
+For the first release, we will include a single puzzle and connect it to our database to enable user authentication and account management within the puzzle experience.
