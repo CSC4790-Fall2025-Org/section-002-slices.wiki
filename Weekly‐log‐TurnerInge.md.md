@@ -11,3 +11,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/3/2025 | linked project/team/repo together| IC | 5|
 |2| 9/3/2025 | began backlog for sprint 2| IC | 25|
 |2| 9/5/2025 | Virtually met with team for updates and continued to work on individual tasks| OC | 40|
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|3| 9/08/25  | stand up w/team: touched based about tasks and week#3 sprint goals  | IC  | 15  |
+|3| 9/08/25  | updated Dr. O  | IC  | 5 |
+|3| 9/08/25  | updated kanban, wiki, and demo presentation for next monday  | IC  | 30  |
+|3| 9/10/25  | continued to work on wiki requirements for week 1 release| IC | 40 |
