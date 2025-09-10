@@ -1,1 +1,1 @@
-Ny times
+Our main competitors is the NY times as they also have daily puzzles. The have great brand recognition, with good community engagement. Where our Slices differ is with it's free and accessibility. Easy to play puzzles that are simple for new users. Our game will implement a broader social aspect allowing for scoring and streak tracking between friends as well.
