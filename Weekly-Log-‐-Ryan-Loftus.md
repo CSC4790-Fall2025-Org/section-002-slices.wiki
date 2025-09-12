@@ -15,3 +15,4 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/6/25 | completed the framework for the word-definition game | OC | 30 |
 |2| 9/8/25 | discussed future steps with teammates. contributed to figma board | OC | 30 |
 
+
