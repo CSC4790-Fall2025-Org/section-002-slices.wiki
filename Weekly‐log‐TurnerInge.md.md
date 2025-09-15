@@ -18,3 +18,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/08/25  | updated Dr. O  | IC  | 5 |
 |3| 9/08/25  | updated kanban, wiki, and demo presentation for next monday  | IC  | 30  |
 |3| 9/10/25  | continued to work on wiki requirements for week 1 release| IC | 40 |
+|3| 9/14/25  | worked more on demo 1 presentation slides | OC | 20 |
