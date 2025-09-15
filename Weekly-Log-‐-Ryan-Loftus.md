@@ -10,9 +10,19 @@ Week 2:
 
 Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|2| 9/3/25 | discussed abstract with other team, linked team and repo | OC | 35 |
+|2| 9/3/25 | discussed abstract with other team, linked team and repo, created logo | OC | 35 |
 |2| 9/5/25 | worked on and the framework of the word-definition match game | OC | 40 |
 |2| 9/6/25 | completed the framework for the word-definition game | OC | 30 |
 |2| 9/8/25 | discussed future steps with teammates. contributed to figma board | OC | 30 |
+
+Week 3: 
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|3| 9/11/25 | began work on presentation and began to develop a concrete aesthetic for game | IC | 35 |
+|3| 9/13/25 | finished figma board and planned how to integrate it into our frontend | IC | 30 |
+|3| 9/14/25 | finished slides and discussed presentation with teammates | OC | 30 |
+|3| 9/15/25 | presented demo 1 | IC | 5 |
+
 
 
