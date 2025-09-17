@@ -21,6 +21,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/08&12/25  | updated kanban, wiki, tasks, and demo presentation for next monday  | IC | 75  |
 |3| 9/13/25  | Figma=>FrontEnd: created and executed from styling, pages, files, ect. committed/pushed. ready for team to pull. + worked on demo ppxt. | OC | 3 hrs |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|4| 9/15/25  | stand up w/partner teams  | IC  | 5  |
+|4| 9/17/25  | Updated wiki and Kanban  | OC  | 10  |
+
 
 
 
