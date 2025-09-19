@@ -1,3 +1,5 @@
+Week 1:
+
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |1| 8/25/25  | talked with potential teammates  | IC  | 20  |
@@ -23,6 +25,14 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/13/25 | finished figma board and planned how to integrate it into our frontend | IC | 30 |
 |3| 9/14/25 | finished slides and discussed presentation with teammates | OC | 30 |
 |3| 9/15/25 | presented demo 1 | IC | 5 |
+
+Week 4:
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|4| 9/17/25 | had team meeting about what the goal of this sprint was  | OC | 15 |
+|4| 9/18/25 | debugged/polished word-definition game | OC | 30 |
+|9| 9/15/25 | team reflection and  | IC | 35 |
 
 
 
