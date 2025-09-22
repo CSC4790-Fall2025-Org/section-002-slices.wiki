@@ -28,6 +28,12 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/19/25  | Out sick again. Notified team beforehand.  | OC  | 2  |
 |4| 9/22/25  | Minor front end edits to leaderboard page. Let my team know that I will for sure do more work next week due to being out sick a lot this week   | OC  | 50  |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|5| 9/22/25  | stand up w/partner teams  | IC  | 10  |
+|5| 9/22/25  | Updated wiki and Kanban  | IC  | 15  |
+
+
 
 
 
