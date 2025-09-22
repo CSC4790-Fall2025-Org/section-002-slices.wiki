@@ -23,6 +23,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |4| 9/15/25| Presented demo 1 presentation | IC | 5 |
-|4| 9/17/25| worked on connecting firestore database | IC | | 40 |
+|4| 9/17/25| worked on connecting firestore database | IC | 40 |
 |4| 9/18/25 | continued connecting database | OC | 30 |
 |4| 9/19/25 | Finalized retrospective and spoke with team about demo 2 | IC | 40 |
