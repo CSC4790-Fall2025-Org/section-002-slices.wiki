@@ -19,3 +19,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/08/25  | updated kanban, wiki, and demo presentation for next monday  | IC  | 30  |
 |3| 9/10/25  | continued to work on wiki requirements for week 1 release| IC | 40 |
 |3| 9/14/25  | worked more on demo 1 presentation slides | OC | 20 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|4| 9/15/25| Presented demo 1 presentation | IC | 5 |
+|4| 9/17/25| worked on connecting firestore database | IC | | 40 |
+|4| 9/18/25 | continued connecting database | OC | 30 |
+|4| 9/19/25 | Finalized retrospective and spoke with team about demo 2 | IC | 40 |
