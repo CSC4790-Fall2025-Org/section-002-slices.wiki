@@ -32,7 +32,14 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |4| 9/17/25 | had team meeting about what the goal of this sprint was  | OC | 15 |
 |4| 9/18/25 | debugged/polished word-definition game | OC | 30 |
-|9| 9/15/25 | team reflection and  | IC | 35 |
+|4| 9/19/25 | team reflection and future planning | IC | 35 |
+
+Week 5:
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|5| 9/22/25 | shared individual progress and started connecting backend to frontend | IC | 30 |
+|5| 9/24/25 | implemented vite into word-def game and optimized to make adding more games easier | OC | 60 |
 
 
 
