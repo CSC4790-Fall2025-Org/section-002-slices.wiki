@@ -30,8 +30,12 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|5| 9/22/25  | stand up w/partner teams  | IC  | 10  |
+|5| 9/22/25  | stand up meeting w/partner teams  | IC  | 10  |
 |5| 9/22/25  | Updated wiki and Kanban  | IC  | 15  |
+|5| 9/24/25  | stand up meeting w/team  | IC  | 15  |
+|5| 9/24/25  | work session during class time  | IC  | 30  |
+
+
 
 
 
