@@ -26,3 +26,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/17/25| worked on connecting firestore database | IC | 40 |
 |4| 9/18/25 | continued connecting database | OC | 30 |
 |4| 9/19/25 | Finalized retrospective and spoke with team about demo 2 | IC | 40 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------
+|5| 9/22/25| Reviewed with team and worked on wiki/database| IC | 40 |
+|5| 9/24/25| Finished login/signup/signout button functionality| IC | 30 |
+|5| 9/25/25| worked on account settings page | OC | 25|
+|5| 9/26/25| continued to work on account settings page/display name virtually with team| OC | 40 |
