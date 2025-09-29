@@ -34,6 +34,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/22/25  | Updated wiki and Kanban  | IC  | 15  |
 |5| 9/24/25  | stand up meeting w/team  | IC  | 15  |
 |5| 9/24/25  | work session during class time  | IC  | 30  |
+|5| 9/28/25  | worked on second memorization matching game  | OC | 40 |
 
 
 
