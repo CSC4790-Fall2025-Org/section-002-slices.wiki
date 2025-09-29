@@ -40,6 +40,11 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |5| 9/22/25 | shared individual progress and started connecting backend to frontend | IC | 30 |
 |5| 9/24/25 | implemented vite into word-def game and optimized to make adding more games easier | OC | 60 |
+|5| 9/26/25 | worked on page nav and planning sprint 6 steps | OC | 20 |
 
+Week 6:
 
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|6| 9/29/25 | pushed game files, worked on connecting to frontend | IC | 30 |
 
