@@ -41,6 +41,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 9/29/25  | stand up meeting w/partner teams  | IC  | 10  |
 |6| 9/29/25  | Updated wiki and Kanban  | IC  | 15  |
 |6| 9/29/25  | stand up meeting w/team  | IC  | 15  |
+|6| 10/01/25  | stand up meeting w/team  | IC  | 15  |
+|6| 10/01/25  | merging branch to main trouble shooting  | IC  | 30  |
 
 
 
