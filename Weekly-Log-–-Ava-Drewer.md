@@ -42,7 +42,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 9/29/25  | Updated wiki and Kanban  | IC  | 15  |
 |6| 9/29/25  | stand up meeting w/team  | IC  | 15  |
 |6| 10/01/25  | stand up meeting w/team  | IC  | 15  |
-|6| 10/01/25  | merging branch to main trouble shooting  | IC  | 30  |
+|6| 10/01/25  | merging branch to main trouble shooting + file system fixes  | IC  | 40  |
+|6| 10/03/25  | refined front end explore page/fixed aesthetics/ scrolling capabilities   | OC  | 2.5 hrs  |
+|6| 10/04/25  | refined front end home/profile page/fixed aesthetics/ scrolling capabilities for leaderboard   | OC  | 1.5 hr  |
+
 
 
 
