@@ -41,5 +41,5 @@ print| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 9/29/25  | stand up meeting w/team  | IC  | 15  |
 |6| 10/01/25  | stand up meeting w/team  | IC  | 15  |
 |6| 10/01/25  | merging branch to main trouble shooting + file system fixes  | IC  | 40  |
-|6| 10/03/25  | created begin button functionality to connect the game to our front end  | OC  | 2 hrs  |
+|6| 10/02/25  | created begin button functionality to connect the game to our front end  | OC  | 2 hrs  |
 |6| 10/05/25  | worked on demo presentation/prep/archives   | OC  | 1 hrs  |
