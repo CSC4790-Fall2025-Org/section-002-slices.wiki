@@ -33,3 +33,13 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/24/25| Finished login,signup, signout button functionality| IC | 30 |
 |5| 9/25/25| worked on account settings page | OC | 25 |
 |5| 9/26/25| met virtually and worked on accountsetting and display name| OC | 40 |
+
+print| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|6| 9/29/25  | stand up meeting w/partner teams  | IC  | 10  |
+|6| 9/29/25  | Updated account Page | IC  | 15  |
+|6| 9/29/25  | stand up meeting w/team  | IC  | 15  |
+|6| 10/01/25  | stand up meeting w/team  | IC  | 15  |
+|6| 10/01/25  | merging branch to main trouble shooting + file system fixes  | IC  | 40  |
+|6| 10/03/25  | created begin button functionality to connect the game to our front end  | OC  | 2 hrs  |
+|6| 10/05/25  | worked on demo presentation/prep/archives   | OC  | 1 hrs  |
