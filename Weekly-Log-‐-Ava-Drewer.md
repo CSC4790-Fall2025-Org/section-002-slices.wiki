@@ -47,6 +47,12 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/04/25  | refined front end home/profile page/fixed aesthetics/ scrolling capabilities for leaderboard   | OC  | 1 hr  |
 |6| 10/05/25  | worked on demo presentation/prep/archives   | OC  | 1 hrs  |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|7| 10/06/25  | presented Demo #2  | IC  | 8  |
+|7| 10/06/25  | Updated wiki and Kanban  | IC  | 5  |
+
+
 
 
 
