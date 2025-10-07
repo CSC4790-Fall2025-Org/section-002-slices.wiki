@@ -47,4 +47,7 @@ Week 6:
 Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |6| 9/29/25 | pushed game files, worked on connecting to frontend | IC | 30 |
+|6| 10/1/25 | made a concrete styling theme and plans to work on it | IC | 30 |
+|6| 10/2/25 | started switching game mechanic | OC | 30 |
+|6| 10/5/25 | finished universal styling and the game switching mechanic | OC | 50 |
 
