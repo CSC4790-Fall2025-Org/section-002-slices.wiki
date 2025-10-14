@@ -51,6 +51,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |7| 10/06/25  | presented Demo #2  | IC  | 8  |
 |7| 10/06/25  | Updated wiki and Kanban  | IC  | 5  |
+|7| 10/10/25  | team decided next steps/goals/roles | OC  | 15  |
+|7| 10/14/25  | added new completed game/noted some front end problems | OC  | 50  |
+
 
 
 
