@@ -34,7 +34,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/25/25| worked on account settings page | OC | 25 |
 |5| 9/26/25| met virtually and worked on accountsetting and display name| OC | 40 |
 
-print| Date | Task Description | IC / OC | Time Spent (min)|
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |6| 9/29/25  | stand up meeting w/partner teams  | IC  | 10  |
 |6| 9/29/25  | Updated account Page | IC  | 15  |
@@ -43,3 +43,9 @@ print| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/01/25  | merging branch to main trouble shooting + file system fixes  | IC  | 40  |
 |6| 10/02/25  | created begin button functionality to connect the game to our front end  | OC  | 120 |
 |6| 10/05/25  | worked on demo presentation/prep/archives   | OC  | 60 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|7| 10/13/25  | worked on scoreboard functionality  | OC  | 30  |
+|7| 10/14/25  | Completed scoreboard visual + updating mechanics  | OC  | 30  |
+|7| 10/15/25  | worked on presenting username and score on profile page  | OC  | 30  |
