@@ -51,3 +51,17 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/2/25 | started switching game mechanic | OC | 30 |
 |6| 10/5/25 | finished universal styling and the game switching mechanic | OC | 50 |
 
+Week 7:
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|7| 10/7/25 | worked on small math game | OC | 30 |
+|7| 10/8/25 | completed math game | OC | 30 |
+|7| 10/10/25 | discussed final arrangements and priorities | IC | 30 |
+
+Week 8 (Post-Break):
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|8| 10/20/25 | started converting pages from HTML to js | OC | 30 |
+|8| 10/22/25 | completed conversion | OC | 30 |
