@@ -24,14 +24,14 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |4| 9/15/25  | stand up w/partner teams  | IC  | 5  |
-|4| 9/17/25  | Updated wiki and Kanban. Out sick from class, but made sure to touch base w/ team and let them know  | OC  | 15  |
+|4| 9/17/25  | updated wiki and Kanban. Out sick from class, but made sure to touch base w/ team and let them know  | OC  | 15  |
 |4| 9/19/25  | Out sick again. Notified team beforehand.  | OC  | 2  |
 |4| 9/22/25  | Minor front end edits to leaderboard page. Let my team know that I will for sure do more work next week due to being out sick a lot this week   | OC  | 50  |
 
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |5| 9/22/25  | stand up meeting w/partner teams  | IC  | 10  |
-|5| 9/22/25  | Updated wiki and Kanban  | IC  | 15  |
+|5| 9/22/25  | updated wiki and Kanban  | IC  | 15  |
 |5| 9/24/25  | stand up meeting w/team  | IC  | 15  |
 |5| 9/24/25  | work session during class time  | IC  | 30  |
 |5| 9/28/25  | worked on second memorization matching game  | OC | 40 |
@@ -39,7 +39,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |6| 9/29/25  | stand up meeting w/partner teams  | IC  | 10  |
-|6| 9/29/25  | Updated wiki and Kanban  | IC  | 15  |
+|6| 9/29/25  | updated wiki and Kanban  | IC  | 15  |
 |6| 9/29/25  | stand up meeting w/team  | IC  | 15  |
 |6| 10/01/25  | stand up meeting w/team  | IC  | 15  |
 |6| 10/01/25  | merging branch to main trouble shooting + file system fixes  | IC  | 40  |
@@ -50,14 +50,21 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |7| 10/06/25  | presented Demo #2  | IC  | 8  |
-|7| 10/06/25  | Updated wiki and Kanban  | IC  | 5  |
+|7| 10/06/25  | updated wiki and Kanban  | IC  | 5  |
 |7| 10/10/25  | team decided next steps/goals/roles | OC  | 15  |
-|7| 10/14/25  | added new completed memory game/noted some front end problems | OC  | 50  |
+|7| 10/14/25  | added new completed memory game/noted some front end problems | OC  | 1hr  |
+|7| 10/14/25  | started a couple new games: word trick & bubble tap | OC  | 50  |
+|7| 10/15/25  | thought of another game: timer | OC  | 1hr  |
 
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|8| 10/20/25  | Updated wiki and Kanban  | IC  | 5  |
-|8| 10/20/25  | team decided next steps/goals/roles | OC  | 15  |
+|8| 10/20/25  | updated wiki and Kanban  | IC  | 5  |
+|8| 10/20/25  | team decided next steps/goals/roles | IC  | 15  |
+|8| 10/22/25  | post demo #2 corrections, fixed wiki, fixed Kanban/updated it  | OC  | 35  |
+|*| 10/21/25  | finalized new games | OC  | 30  |
+|8| 10/22/25  | fixed card matching game/wrapped up and pushed 4 new games: timer, sorting, bubble, word trick   | OC  | 2.15hrs |
+
+
 
 
 
