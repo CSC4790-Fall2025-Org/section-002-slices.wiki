@@ -1,0 +1,1 @@
+AI was used as a tool to support development, not as a standalone solution. It assisted with ideation, debugging, and refinement, but all final decisions and implementations were made by the team. The project reflects human judgment, creativity, and oversight throughout.
