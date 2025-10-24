@@ -49,3 +49,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |7| 10/13/25  | worked on scoreboard functionality  | OC  | 30  |
 |7| 10/14/25  | Completed scoreboard visual + updating mechanics  | OC  | 30  |
 |7| 10/15/25  | worked on presenting username and score on profile page  | OC  | 30  |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|8| 10/20/25  | discussed demo 3 goals with group  | IC  | 20  |
+|8| 10/21/25  | Worked on SportsTrivia Game  | OC  | 60  |
+|8| 10/22/25  | Worked on GeographyTrivia Game  | OC  | 60  |
+|8| 10/22/25  | Worked on game functionality | IC | 30 |
+|8| 10/23/25  | Worked on api erros within trivia games | OC | 30 |
