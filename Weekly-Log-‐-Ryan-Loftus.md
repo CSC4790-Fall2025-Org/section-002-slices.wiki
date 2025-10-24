@@ -65,3 +65,6 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |8| 10/20/25 | started converting pages from HTML to js | OC | 30 |
 |8| 10/22/25 | completed conversion | OC | 30 |
+|8| 10/23/25 | fixed a lot of quality-of-life features | OC | 180 |
+|8| 10/24/25 | updated kanban board and discussed future additions | IC | 30 |
+
