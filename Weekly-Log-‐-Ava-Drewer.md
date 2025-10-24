@@ -61,8 +61,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/20/25  | updated wiki and Kanban  | IC  | 5  |
 |8| 10/20/25  | team decided next steps/goals/roles | IC  | 15  |
 |8| 10/22/25  | post demo #2 corrections, fixed wiki, fixed Kanban/updated it  | OC  | 35  |
-|*| 10/21/25  | finalized new games | OC  | 30  |
+|8| 10/21/25  | finalized new games | OC  | 30  |
 |8| 10/22/25  | fixed card matching game/wrapped up and pushed 4 new games: timer, sorting, bubble, word trick   | OC  | 2.15hrs |
+|8| 10/20/25  | updated wiki and Kanban w/team. made further plans/goals for next week  | IC  | 15  |
 
 
 
