@@ -65,6 +65,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/22/25  | fixed card matching game/wrapped up and pushed 4 new games: timer, sorting, bubble, word trick   | OC  | 2.15hrs |
 |8| 10/20/25  | updated wiki and Kanban w/team. made further plans/goals for next week  | IC  | 15  |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|9| 10/27/25  | updated wiki and Kanban & fixed Demo #2 release materials  | IC  | 15  |
+|9| 10/27/25  | team sharing updates + new sprint delegation | IC  | 15  |
+
 
 
 
