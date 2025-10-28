@@ -57,3 +57,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/22/25  | Worked on GeographyTrivia Game  | OC  | 60  |
 |8| 10/22/25  | Worked on game functionality | IC | 30 |
 |8| 10/23/25  | Worked on api erros within trivia games | OC | 30 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|9| 10/27/25  | met with buddy teams  | IC  | 5  |
+|9| 10/27/25  | Created add a friend functionality | OC  | 20  |
+|9| 10/27/25  | created filter leaderboard by friends  | OC  | 30  |
+
+
