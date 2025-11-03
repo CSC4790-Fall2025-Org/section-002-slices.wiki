@@ -63,5 +63,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/27/25  | met with buddy teams  | IC  | 5  |
 |9| 10/27/25  | Created add a friend functionality | OC  | 20  |
 |9| 10/27/25  | created filter leaderboard by friends  | OC  | 30  |
-
+|9| 10/29/25  | worked on kanban/wiki with team  | IC  | 15 |
+|9| 10/29/25  | worked on delete account functionality  | OC  | 25  |
 
