@@ -72,6 +72,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/29/25  | updated wiki and Kanban & completed some work in class/brainstorming  | IC  | 35  |
 |9| 10/31/25  | discussed next steps virtually. Shared my plan due to interview business this week and to make a lot of progress this weekend | IC  | 30  |
 |9| 11/01/25  | pushed functional/aesthetic updates to memory and bubble game/updated kanban/wiki | IC  | 70  |
+|9| 11/02/25  | worked on potential holiday games. Christmas catcher (milk, coal, cookies) | IC  | 90  |
 
 
 
