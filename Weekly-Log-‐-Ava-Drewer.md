@@ -74,6 +74,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 11/01/25  | pushed functional/aesthetic updates to memory and bubble game/updated kanban/wiki | IC  | 70  |
 |9| 11/02/25  | worked on potential holiday games. Christmas catcher (milk, coal, cookies) | IC  | 90  |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|10| 11/03/25  | updated wiki and Kanban  | IC  | 15  |
+|10| 11/03/25  | team sharing updates + poster draft | IC  | 15  |
+
 
 
 
