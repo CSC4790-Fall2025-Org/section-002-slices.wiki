@@ -48,5 +48,12 @@ Players can swipe to skip puzzles, but with a short penalty before the next roun
 Designed to be quick, fun, and easy to fit into a daily routine. 
 A leaderboard feature is included, with local rankings available and a contacts-based comparison planned for future updates.
 
+**Poster Draft Abstract**
+
+Slices is a fast-paced puzzle game where users solve daily mini-challenges against the clock. 
+Players skip puzzles, but with a short penalty before the next round. 
+Designed to be quick, fun, and easy to fit into a daily routine. 
+A leaderboard feature is included, with local rankings available and a contacts-based comparison planned for future updates.
+
 
  
