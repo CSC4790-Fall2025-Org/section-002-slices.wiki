@@ -82,6 +82,6 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |10| 10/3/25 | started work on poster | IC | 30 |
 |10| 10/4/25 | recreated logo for poster | OC | 10 |
-|10| 11/5/25 | removed api limit from trivia games | OC | 30 |
+|10| 11/5/25 | removed api limit from trivia games, revamped kanban board | OC | 60 |
 
 
