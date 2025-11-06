@@ -68,3 +68,20 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/23/25 | fixed a lot of quality-of-life features | OC | 180 |
 |8| 10/24/25 | updated kanban board and discussed future additions | IC | 30 |
 
+Week 9:
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|8| 10/28/25 | added emoji game | OC | 45 |
+|8| 10/29/25 | discussed final scope of project with team | IC | 20 |
+|8| 10/30/25 | worked on reformatting the games | OC | 30 |
+
+Week 10:
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|10| 10/3/25 | started work on poster | IC | 30 |
+|10| 10/4/25 | recreated logo for poster | OC | 10 |
+|10| 11/5/25 | removed api limit from trivia games | OC | 30 |
+
+
