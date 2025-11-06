@@ -72,9 +72,9 @@ Week 9:
 
 Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|8| 10/28/25 | added emoji game | OC | 45 |
-|8| 10/29/25 | discussed final scope of project with team | IC | 20 |
-|8| 10/30/25 | worked on reformatting the games | OC | 30 |
+|9| 10/28/25 | added emoji game | OC | 45 |
+|9| 10/29/25 | discussed final scope of project with team | IC | 20 |
+|9| 10/30/25 | worked on reformatting the games | OC | 30 |
 
 Week 10:
 
