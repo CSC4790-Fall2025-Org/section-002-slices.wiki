@@ -81,7 +81,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/05/25  | team sharing updates + updated wiki and Kanban + goals for the week | IC  | 25  |
 |10| 11/07/25  | completed digital poster draft| OC  | 60 |
 |10| 11/08/25  | conducted testing with my 2 roomates | OC | 40 |
-|10| 11/09/25  | shared testing issues with team, added them to kanban, updated weekly log | OC | 25
+|10| 11/09/25  | shared testing issues with team, added them to kanban, updated weekly log | OC | 40
 
 
 
