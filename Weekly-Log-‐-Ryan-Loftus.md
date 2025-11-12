@@ -85,3 +85,9 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/5/25 | removed api limit from trivia games, revamped kanban board | OC | 60 |
 |10| 11/6/25 | continued to revamp kanban, updated some quality of life features | OC | 40 |
 
+Week 11:
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|10| 10/10/25 | discussed poster and final steps with team | IC | 30 |
+|10| 10/11/25 | worked on styling for games | OC | 60 |
