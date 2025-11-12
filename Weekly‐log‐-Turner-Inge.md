@@ -66,3 +66,21 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/29/25  | worked on kanban/wiki with team  | IC  | 15 |
 |9| 10/29/25  | worked on delete account functionality  | OC  | 25  |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|10| 11/3/25  | worked on kanban board brainstormed poster ideas | IC  | 20  |
+|10| 11/3/25  | worked on play daily once per day | OC  | 40  |
+|10| 11/4/25  | added streak functionality  | OC  | 30  |
+|10| 11/5/25  | continued work on playing daily once with firestore  | OC  | 25 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|9| 10/27/25  | met with buddy teams  | IC  | 5  |
+|9| 10/27/25  | Created add a friend functionality | OC  | 20  |
+|9| 10/27/25  | created filter leaderboard by friends  | OC  | 30  |
+|9| 10/29/25  | worked on kanban/wiki with team  | IC  | 15 |
+|9| 10/29/25  | worked on delete account functionality  | OC  | 25  |
+
+
+
+
