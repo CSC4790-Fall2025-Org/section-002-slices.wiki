@@ -83,6 +83,15 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/08/25  | conducted testing with my 2 roomates | OC | 40 |
 |10| 11/09/25  | shared testing issues with team, added them to kanban, updated weekly log | OC | 40
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|11| 11/11/25  | updated wiki and Kanban  | IC  | 15  |
+|11| 11/11/25  | team sharing updates + poster draft on paper | IC  | 20  |
+|11| 11/12/25  |  | IC  | 25  |
+|11| 11/15/25  | | OC  | 60 |
+|11| 11/16/25  |  | OC | 40 |
+|11| 11/16/25  |  | OC | 40
+
 
 
 
