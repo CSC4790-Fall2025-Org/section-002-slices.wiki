@@ -88,10 +88,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/11/25  | updated wiki and Kanban  | IC  | 15  |
 |11| 11/11/25  | team sharing updates + poster draft updates to team + TESTING RESULTS #1 | IC  | 25  |
 |11| 11/12/25  | discussed problems + roles + what needs to be done | IC  | 25  |
-|11| 11/12/25  | updated our slides for DEMO #3, added 2 new artifacts, updated my wiki | IC  | 1.5  |
-|11| 11/15/25  | | OC  | 60 |
-|11| 11/16/25  |  | OC | 40 |
-|11| 11/16/25  |  | OC | 40
+|11| 11/12/25  | updated our slides for DEMO #3, added 2 new artifacts, updated my wiki | OC  | 1.5  |
+|11| 11/16/25  | slide updates/practice + kanban and wiki updates| OC | 60 |
+
 
 
 
