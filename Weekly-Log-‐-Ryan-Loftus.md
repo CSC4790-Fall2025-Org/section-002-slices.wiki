@@ -89,5 +89,15 @@ Week 11:
 
 Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|11| 10/10/25 | discussed poster and final steps with team | IC | 30 |
-|11| 10/11/25 | worked on styling for games | OC | 60 |
+|11| 11/10/25 | discussed poster and final steps with team | IC | 30 |
+|11| 11/11/25 | worked on styling for games | OC | 60 |
+|11| 11/13/25 | formatted and worked on poster | IC | 30 |
+|11| 11/15/25 | prepared presentation for release 3 | IC | 30 |
+
+Week 12:
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|12| 11/17/25 | release 3 presentation | IC | 20 |
+
+
