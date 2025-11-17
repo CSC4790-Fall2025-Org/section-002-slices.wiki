@@ -75,11 +75,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|9| 10/27/25  | met with buddy teams  | IC  | 5  |
-|9| 10/27/25  | Created add a friend functionality | OC  | 20  |
-|9| 10/27/25  | created filter leaderboard by friends  | OC  | 30  |
-|9| 10/29/25  | worked on kanban/wiki with team  | IC  | 15 |
-|9| 10/29/25  | worked on delete account functionality  | OC  | 25  |
+|11| 11/10/25  | worked on kanban board  | IC  | 15  |
+|11| 11/11/25  | improved authentication bugs| OC  | 20  |
+|11| 11/12/25  | created forgot password/reset password functionailty  | IC  | 30  |
+|11| 11/12/25  | stored users highscores  | OC  | 15 |
+|11| 11/14/25  | worded on demo 3 presentation slides  | IC  | 45  |
 
 
 
