@@ -89,7 +89,18 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/11/25  | team sharing updates + poster draft updates to team + TESTING RESULTS #1 | IC  | 25  |
 |11| 11/12/25  | discussed problems + roles + what needs to be done | IC  | 25  |
 |11| 11/12/25  | updated our slides for DEMO #3, added 2 new artifacts, updated my wiki | OC  | 1.5  |
+|11| 11/15/25  | demo #3/presentation practice| OC | 30 |
 |11| 11/16/25  | slide updates/practice + kanban and wiki updates| OC | 60 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|12| 11/17/25  | presented demo #3  | IC  | 8  |
+|12| 11/17/25  | kanban and wiki updates| OC | 10 |
+|12| 11/19/25  | demo #3 fixes & solution w/ team| IC | 30 |
+|12| 11/19/25  | game styling fixes for: bubble pop, sorting, word, color name, and diff emoji| OC | 3 hrs |
+
+
+
 
 
 
