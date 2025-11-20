@@ -98,7 +98,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |12| 11/17/25  | kanban and wiki updates| OC | 10 |
 |12| 11/19/25  | demo #3 fixes & solution w/ team| IC | 30 |
 |12| 11/19/25  | game styling fixes for: bubble pop, sorting, word, color name, and diff emoji| OC | 3 hrs |
-|12| 11/19/25  | post game fix mobile testing| OC |  |
+|12| 11/20/25  | remaining game styling fixes + account page stying fix| OC | 1hr |
+|12| 11/20/25  | POST game fix edits/finishing touches computer/mobile testing + added issues to Kanban| OC | 1hr |
 
 
 
