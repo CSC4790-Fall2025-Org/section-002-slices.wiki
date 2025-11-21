@@ -15,3 +15,13 @@ TS-11 | Form Input | Sign up or log in with test credentials | Valid inputs subm
 TS-12 | Explore Page | Open Explore tab | Displays list of games with preview cards | Cards render correctly | Pass | P3 | AD | Load time under 2s
 TS-13 | Footer/Links | Scroll to bottom of any page | Footer visible with working links | All links redirect properly | Pass | P3 | AD | Tested on Chrome
 TS-14 | Logout | Log out from Account page | Returns to Home and clears session | Works as expected | Pass | P2 | AD | State resets correctly
+
+TESTING #2
+ID | Area | Steps (what you did) | Expected | Actual | Status | Sev | Owner | Notes
+-- | -- | -- | -- | -- | -- | -- | -- | --
+TS-01 | Times Up! Game | Open Times Up! → observe layout and colors | Layout consistent with other games; timer and cards centered | Minor misalignment and inconsistent styling | Fail | P3 | RL | Adjust margins and ensure shared component styles applied
+TS-02 | Add Friends | Navigate to Add Friends page → test input and layout | Input field and friend list aligned properly | Elements misaligned; spacing inconsistent | Fail | P2 | RL | Apply consistent container width; review flex alignment
+TS-03 | Explore Page (Mobile) | Open Explore on mobile view | Content centered and responsive | Page content shifted off-center | Fail | P2 | AD | Update grid layout or margin-auto rules
+TS-04 | Back Button (Mobile) | Navigate to any game → check back button on mobile | Back button uses consistent icon style | Displays as emoji arrow instead of icon asset | Fail | P3 | RL | Replace emoji with SVG/icon for consistent UI
+TS-05 | Countdown Timer | Start Times Up! → observe countdown on mobile and desktop | Countdown centered in both layouts | Countdown off-center on both | Fail | P2 | RL | Fix centering via flex or absolute positioning
+TS-06 | Profile Picture Menu | Open Account → select profile picture menu | Menu aligned and image preview displayed correctly | Misaligned menu and cropped image | Fail | P2 | AD | Fix image scaling and dropdown alignment
