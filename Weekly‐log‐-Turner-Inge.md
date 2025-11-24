@@ -81,6 +81,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/12/25  | stored users highscores  | OC  | 15 |
 |11| 11/14/25  | worded on demo 3 presentation slides  | IC  | 45  |
 
-
-
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|12| 11/17/25  | Worked on styling of skip button | OC  | 15  |
+|12| 11/19/25  | worked on styling bugs| IC  | 20  |
+|12| 11/20/25  | Added profile picture functionality  | OC  | 35 |
+|12| 11/21/25  | Discussed poster ideas  | IC  | 30 |
 
