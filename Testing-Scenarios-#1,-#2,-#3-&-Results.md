@@ -25,3 +25,10 @@ TS-03 | Explore Page (Mobile) | Open Explore on mobile view | Content centered a
 TS-04 | Back Button (Mobile) | Navigate to any game → check back button on mobile | Back button uses consistent icon style | Displays as emoji arrow instead of icon asset | Fail | P3 | RL | Replace emoji with SVG/icon for consistent UI
 TS-05 | Countdown Timer | Start Times Up! → observe countdown on mobile and desktop | Countdown centered in both layouts | Countdown off-center on both | Fail | P2 | RL | Fix centering via flex or absolute positioning
 TS-06 | Profile Picture Menu | Open Account → select profile picture menu | Menu aligned and image preview displayed correctly | Misaligned menu and cropped image | Fail | P2 | AD | Fix image scaling and dropdown alignment
+
+TESTING #3-Ava: After final version edits
+TS-01: add pfp page off centered + maybe add 2 more for even num
+TS-02: times up page has random grey bar at top?
+TS-03: Countdown off centered for only mobile
+TS-04: Explore page slightly right leaning still
+
