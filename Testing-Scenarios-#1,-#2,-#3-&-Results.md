@@ -27,8 +27,8 @@ TS-05 | Countdown Timer | Start Times Up! → observe countdown on mobile and de
 TS-06 | Profile Picture Menu | Open Account → select profile picture menu | Menu aligned and image preview displayed correctly | Misaligned menu and cropped image | Fail | P2 | AD | Fix image scaling and dropdown alignment
 
 TESTING #3-Ava: After final version edits
-TS-01: add pfp page off centered + maybe add 2 more for even num
-TS-02: times up page has random grey bar at top?
-TS-03: Countdown off centered for only mobile
-TS-04: Explore page slightly right leaning still
+TS-01: add pfp page off centered + maybe add 2 more for even num |
+TS-02: times up page has random grey bar at top? |
+TS-03: Countdown off centered for only mobile |
+TS-04: Explore page slightly right leaning still |
 
