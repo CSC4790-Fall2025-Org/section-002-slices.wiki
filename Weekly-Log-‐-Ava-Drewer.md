@@ -100,6 +100,15 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |12| 11/19/25  | game styling fixes for: bubble pop, sorting, word, color name, and diff emoji| OC | 3 hrs |
 |12| 11/20/25  | remaining game styling fixes + account page stying fix| OC | 1hr |
 |12| 11/20/25  | POST game fix edits/finishing touches computer/mobile testing + added issues to Kanban| OC | 1hr |
+|12| 11/24/25  | peer eval #3| OC | 20 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|13| 12/01/25  | poster wrap ups + assigning lightning talk script | IC  | 50  |
+|13| 12/01/25  | kanban and wiki updates| OC | 15 |
+|13| 12/01/25  | final edits: small bugs, tweaks, and styling....| OC | 3hrs |
+|13| 12/01/25  | Post edits testing #3 and documentation| OC | 25  |
+
 
 
 
