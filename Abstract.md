@@ -55,5 +55,8 @@ Players skip puzzles, but with a short penalty before the next round.
 Designed to be quick, fun, and easy to fit into a daily routine. 
 A leaderboard feature is included, with contacts-based ranking comparison.
 
+Final Abstract:
+SLICES is a fast-paced puzzle game where users solve daily mini-challenges against the clock. Designed to be quick, fun, and easy to fit into a daily routine, it allows players to skip puzzles with a brief penalty before the next round. A leaderboard with friend-based rankings encourages friendly competition.
+
 
  
