@@ -108,6 +108,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |13| 12/01/25  | kanban and wiki updates| OC | 15 |
 |13| 12/01/25  | final edits: small bugs, tweaks, and styling....| OC | 3hrs |
 |13| 12/01/25  | Post edits testing #3 and documentation| OC | 25  |
+|13| 12/02/25  | more final edits, friday resources prep, lightening talking prep| OC | 2hrs |
+
 
 
 
