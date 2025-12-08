@@ -107,9 +107,14 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |13| 12/1/25 | worked on slides and poster | IC | 30 |
 |13| 12/3/25 | practiced lightning talk | IC | 30 |
-|13| 12/4/25 | finalized speaking roles for lightning talk, fixed qr code error | OC | 30 |
+|13| 12/4/25 | finalized speaking roles / practiced for lightning talk, fixed qr code error | OC | 60 |
 |13| 12/5/25 | lightning talk and poster session | OC | 150 |
 
+Week 14: 
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|14| 12/8/25 | project retrospective | IC | 30 |
 
 
 
