@@ -102,6 +102,9 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)|
 |12| 11/19/25 | began planning for final lightning talk | IC | 30 |
 
 Week 13 (post Thanksgiving):
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
 |13| 12/1/25 | worked on slides and poster | IC | 15 |
 |13| 12/3/25 | practiced lightning talk | IC | 15 |
 |13| 12/4/25 | finalized speaking roles for lightning talk | OC | 25 |
