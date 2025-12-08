@@ -110,7 +110,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |13| 12/01/25  | Post edits testing #3 and documentation| OC | 25  |
 |13| 12/02/25  | more final edits, friday resources prep, lightening talking prep| OC | 2hrs |
 |13| 12/03/25  | more final edits, lightening talking, what we are weaing, etc. | IC/OC | 2hrs |
-|13| 12/04/25  | Lightning talk + symposium | IC/OC | 4hrs |
+|13| 12/04/25  | Lightning talk + symposium | IC/OC | 3hrs |
 
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
