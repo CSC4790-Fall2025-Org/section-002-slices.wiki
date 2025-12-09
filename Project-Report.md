@@ -17,6 +17,11 @@
    | As a competitive person, I want to connect with friends on the platform so that I can compare my progress with theirs. | Met *demo 1|
    | As an older and less tech-savvy user, I want simple navigation so that I can reach any main feature in two taps or fewer. | Met *demo 1 |
    | As someone with limited free time, I want games to load within 3 seconds so that I can start playing right away. | Met *demo 1|
+   | As a user I'd like to compare my scores to those locally nearby  |  deferred  |
+
 
 ## Initial Wireframe
 <img width="247" height="500" alt="image" src="https://github.com/user-attachments/assets/bcac29d9-2d91-42ba-a13c-1c9b3503e498" />
+
+## Scope Adjustments
+Some scoping aspects that changed were that of the leaderboard. Initial goals were to show the local scores, but changed to show the scores of the entire database daily scores which you can then filter, by all-timescores or your friends. As the project progessed some scoping evolved such as the variety of games and how the skip would work. More specifically the skip went from being planned as a swiping feature to a button feature.
