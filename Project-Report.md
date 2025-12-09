@@ -4,9 +4,19 @@
 
 ## [Project Management](https://github.com/orgs/CSC4790-Fall2025-Org/projects/18)
 
-User story| Status | 
-| ------------- | ------------- | 
-| As a casual gamer, I want to see a screen that is minimal and not overcrowded so that I don't get confused | Met |
-| As a user I want to be able to play simple games so I can relieve stress throughout my day | Met |
-| As an everyday gamer I want to be able to sign into a slices account so that I can save my streak and scores | Met |
-| As a Users I want to be able to update profile picture | Met |
+
+## Key User Stories
+   |User story| Status (*Where its from)| 
+   | ------------- | ------------- | 
+   | As a casual gamer, I want to see a screen that is minimal and not overcrowded so that I don't get confused | Met *shallow trench |
+   | As a user I want to be able to play simple games so I can relieve stress throughout my day | Met *shallow trench |
+   | As an everyday gamer I want to be able to sign into a slices account so that I can save my streak and scores | Met *shallow trench|
+   | As a Users I want to be able to update profile picture | Met *shallow trench |
+   | As a busy student, I want to sign in to my Slices account with my email so that my progress is saved when I switch devices. | Met *demo 1|
+   | As someone with two jobs, I want quick and sim#ple stress-relief games so that I can relax during short breaks | Met *demo 1|
+   | As a competitive person, I want to connect with friends on the platform so that I can compare my progress with theirs. | Met *demo 1|
+   | As an older and less tech-savvy user, I want simple navigation so that I can reach any main feature in two taps or fewer. | Met *demo 1 |
+   | As someone with limited free time, I want games to load within 3 seconds so that I can start playing right away. | Met *demo 1|
+
+## Initial Wireframe
+<img width="247" height="500" alt="image" src="https://github.com/user-attachments/assets/bcac29d9-2d91-42ba-a13c-1c9b3503e498" />
