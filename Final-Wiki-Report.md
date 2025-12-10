@@ -56,9 +56,9 @@ Link to two or more screenshots for the user interface of your application.
 ## 7. Testing
 ### [Test Scenarios](https://github.com/CSC4790-Fall2025-Org/section-002-slices/wiki/Testing-Scenarios-%231,-%232,-%233-&-Results)
 ### 7.3 Known Issues
-### Some Issues from kanban
- [1.](https://github.com/CSC4790-Fall2025-Org/section-002-slices/issues/100)<br>
- [2.](https://github.com/CSC4790-Fall2025-Org/section-002-slices/issues/102)
+#### Some Issues from kanban
+ > [1.](https://github.com/CSC4790-Fall2025-Org/section-002-slices/issues/100)<br>
+ > [2.](https://github.com/CSC4790-Fall2025-Org/section-002-slices/issues/102)
 
 8. Future Plans for the Project
 New content – Briefly indicate where you’d like to go next with the project. Will you continue it as a
