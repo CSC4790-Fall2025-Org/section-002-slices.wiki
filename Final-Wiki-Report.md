@@ -39,14 +39,12 @@ New content – Provide a one-paragraph narrative to accompany your updated desi
 ### 5.2 Design Diagram(s)
 Link to your updated design diagram here.
 
-6. Implementation
-6.1 Development Environment
-Link to the tech stack wiki entry for your project and the development tools you used. If you have
-more than one repo, be sure to identify the purpose and URL of each one
-6.2 Implementation Challenges
-New content – Briefly explain any obstacles you encountered during implementation and how you
-resolved them. Several teams already documented these to some degree; if so, link to the wiki
-entry or issue.
+## 6. Implementation
+
+### 6.1 Development Environment
+   [Tech Stack](https://github.com/CSC4790-Fall2025-Org/section-002-slices/wiki/Tech-Stack)
+
+### 6.2 [Implementation Challenges](https://github.com/CSC4790-Fall2025-Org/section-002-slices/wiki/Implementation-Challenges)
 6.3 Code Samples
 Link to two or more small code snippets for key aspects of your project. Ones that show how you
 resolved the challenges in 6.2 are particularly relevant. These may be sections of a file or a
