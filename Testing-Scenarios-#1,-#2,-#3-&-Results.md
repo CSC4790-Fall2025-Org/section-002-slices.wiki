@@ -16,7 +16,7 @@ TS-12 | Explore Page | Open Explore tab | Displays list of games with preview ca
 TS-13 | Footer/Links | Scroll to bottom of any page | Footer visible with working links | All links redirect properly | Pass | P3 | AD | Tested on Chrome
 TS-14 | Logout | Log out from Account page | Returns to Home and clears session | Works as expected | Pass | P2 | AD | State resets correctly
 
-TESTING #2
+RELEASE TESTING #2
 ID | Area | Steps (what you did) | Expected | Actual | Status | Sev | Owner | Notes
 -- | -- | -- | -- | -- | -- | -- | -- | --
 TS-01 | Times Up! Game | Open Times Up! → observe layout and colors | Layout consistent with other games; timer and cards centered | Minor misalignment and inconsistent styling | P | P3 | RL | Adjust margins and ensure shared component styles applied
@@ -26,7 +26,7 @@ TS-04 | Back Button (Mobile) | Navigate to any game → check back button on mob
 TS-05 | Countdown Timer | Start Times Up! → observe countdown on mobile and desktop | Countdown centered in both layouts | Countdown off-center on both | P | P2 | RL | Fix centering via flex or absolute positioning
 TS-06 | Profile Picture Menu | Open Account → select profile picture menu | Menu aligned and image preview displayed correctly | Misaligned menu and cropped image | P | P2 | AD | Fix image scaling and dropdown alignment
 
-TESTING #3
+RELEASE TESTING #3
 
 ID | Area | Steps (what you did) | Expected | Actual | Status | Sev | Owner | Notes
 -- | -- | -- | -- | -- | -- | -- | -- | --
