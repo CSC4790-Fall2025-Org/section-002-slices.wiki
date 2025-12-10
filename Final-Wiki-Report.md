@@ -8,7 +8,7 @@ Ava Drewer, Ryan Loftus, Turner Inge
 ### 1.5 [Final Demo Video](https://villanova-my.sharepoint.com/:v:/r/personal/koberm01_villanova_edu/Documents/2025%20Senior%20Projects/8-Slices/Final%20Deliveries-%20SLICES-20251209_151202-Meeting%20Recording.mp4?csf=1&web=1&e=meS6v0) 
 
 ## 2. Requirements
-## 2.1 Key User Stories
+### 2.1 Key User Stories
 |User story| Status (*Where its from)| 
    | ------------- | ------------- | 
    | As a casual gamer, I want to see a screen that is minimal and not overcrowded so that I don't get confused | Met *shallow trench |
