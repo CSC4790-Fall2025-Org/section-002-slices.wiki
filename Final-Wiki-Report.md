@@ -1,29 +1,33 @@
-1. Final Artifact links
-1.1 Final Abstract – SLICES
+## 1. Final Artifact links
+### 1.1 [Final Abstract](https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/main/abstract/SLICES%20Abstract) – SLICES <br>
 Ava Drewer, Ryan Loftus, Turner Inge
-## [Abstract](https://github.com/CSC4790-Fall2025-Org/section-002-slices/wiki/FinalAbstract)
-1.2 Final Poster – 
-1.3 Lightning Talk – 
-1.4 Project Management – 
-1.5 Final Demo Video – 
+### 1.2 [Poster](https://www.canva.com/design/DAG32SbupmI/Nm79o01km4uTHQjlUdmd7w/view?utm_content=DAG32SbupmI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h937bb1867c)
 
-2. Requirements
-2.1 Key User Stories
-User Story Status
-As a <user>, I want <feature>, so that <why>… Met
-*Shallow trench
-As a <user>… Deferred
-2.2 Requirements Analysis Artifact
-New projects for this semester, link to the artifact that you submitted for Release 1 - this would be
-one of the following: interviews with stakeholders, observation of stakeholders, wireframe (or
-storyboards for game).
-Projects continued from CSC 4700, link to documentation of adjustments made to your existing
-project for Release 1.
+### 1.3 [Lightning Talk](https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/main/lightning-talk/Slices%20Lightning%20Talk.pptx)
+### 1.4 [Project Management](https://github.com/orgs/CSC4790-Fall2025-Org/projects/18) 
+### 1.5 [Final Demo Video](https://villanova-my.sharepoint.com/:v:/r/personal/koberm01_villanova_edu/Documents/2025%20Senior%20Projects/8-Slices/Final%20Deliveries-%20SLICES-20251209_151202-Meeting%20Recording.mp4?csf=1&web=1&e=meS6v0) 
 
-3. Scope Adjustments
-New content – Briefly indicate how the scope of your project evolved over the semester. Cover any
-pivots that your project made. Be specific and relate your answer to the requirements. Limit to one
-paragraph max.
+## 2. Requirements
+## 2.1 Key User Stories
+|User story| Status (*Where its from)| 
+   | ------------- | ------------- | 
+   | As a casual gamer, I want to see a screen that is minimal and not overcrowded so that I don't get confused | Met *shallow trench |
+   | As a user I want to be able to play simple games so I can relieve stress throughout my day | Met *shallow trench |
+   | As an everyday gamer I want to be able to sign into a slices account so that I can save my streak and scores | Met *shallow trench|
+   | As a Users I want to be able to update profile picture | Met *shallow trench |
+   | As a busy student, I want to sign in to my Slices account with my email so that my progress is saved when I switch devices. | Met *demo 1|
+   | As someone with two jobs, I want quick and sim#ple stress-relief games so that I can relax during short breaks | Met *demo 1|
+   | As a competitive person, I want to connect with friends on the platform so that I can compare my progress with theirs. | Met *demo 1|
+   | As an older and less tech-savvy user, I want simple navigation so that I can reach any main feature in two taps or fewer. | Met *demo 1 |
+   | As someone with limited free time, I want games to load within 3 seconds so that I can start playing right away. | Met *demo 1|
+   | As a user I'd like to compare my scores to those locally nearby  |  deferred  |
+
+### 2.2 Requirements Analysis Artifact
+   Initial Wireframe<br>
+<img width="247" height="500" alt="image" src="https://github.com/user-attachments/assets/bcac29d9-2d91-42ba-a13c-1c9b3503e498" />
+
+## 3. Scope Adjustments<br>
+Some scoping aspects that changed were that of the leaderboard. Initial goals were to show the local scores, but changed to show the scores of the entire database daily scores which you can then filter, by all-timescores or your friends. As the project progessed some scoping evolved such as the variety of games and how the skip would work. More specifically the skip went from being planned as a swiping feature to a button feature.
 
 4. Risks
 Link to the risks you enumerated on your wiki.
