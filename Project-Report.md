@@ -8,6 +8,7 @@
 ## [Final Demo Vid](https://villanova-my.sharepoint.com/:v:/r/personal/adrewer_villanova_edu/Documents/Recordings/Final%20Deliveries-%20SLICES-20251209_151202-Meeting%20Recording.mp4?csf=1&web=1&e=ph0vMt&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 
+
 ## Key User Stories
    |User story| Status (*Where its from)| 
    | ------------- | ------------- | 
@@ -23,7 +24,7 @@
    | As a user I'd like to compare my scores to those locally nearby  |  deferred  |
 
 
-## Initial Wireframe
+## Initial Wireframe <br>
 <img width="247" height="500" alt="image" src="https://github.com/user-attachments/assets/bcac29d9-2d91-42ba-a13c-1c9b3503e498" />
 
 ## Scope Adjustments
