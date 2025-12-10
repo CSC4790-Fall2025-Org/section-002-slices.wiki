@@ -47,7 +47,7 @@ Link to your updated design diagram here.
 ### 6.2 [Implementation Challenges](https://github.com/CSC4790-Fall2025-Org/section-002-slices/wiki/Implementation-Challenges)
 ### 6.3 Code Samples
 ## Leaderboard display
-    onSnapshot(q, (snap)``` => {
+    onSnapshot(q, (snap) => {
         setLeaderboard(
           snap.docs.map((d, i) => ({
             rank: i + 1,
