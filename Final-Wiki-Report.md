@@ -29,13 +29,14 @@ Ava Drewer, Ryan Loftus, Turner Inge
 ## 3. Scope Adjustments<br>
 Some scoping aspects that changed were that of the leaderboard. Initial goals were to show the local scores, but changed to show the scores of the entire database daily scores which you can then filter, by all-timescores or your friends. As the project progessed some scoping evolved such as the variety of games and how the skip would work. More specifically the skip went from being planned as a swiping feature to a button feature.
 
-4. Risks
-Link to the risks you enumerated on your wiki.
+## 4. Risks
+### [Risk Identification & Mitigation Plans](https://github.com/CSC4790-Fall2025-Org/section-002-slices/wiki/Risk_Identification_Mitigation_Plans)
 
-5. Design
-5.1 Design Narrative
+
+## 5. Design
+### 5.1 Design Narrative
 New content – Provide a one-paragraph narrative to accompany your updated design diagram.
-5.2 Design Diagram(s)
+### 5.2 Design Diagram(s)
 Link to your updated design diagram here.
 
 6. Implementation
