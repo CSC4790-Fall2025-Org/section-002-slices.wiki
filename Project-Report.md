@@ -2,7 +2,10 @@
 
 ## [Poster](https://www.canva.com/design/DAG32SbupmI/Nm79o01km4uTHQjlUdmd7w/view?utm_content=DAG32SbupmI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h937bb1867c)
 
+
 ## [Project Management](https://github.com/orgs/CSC4790-Fall2025-Org/projects/18)
+
+## [Final Demo Vid](https://villanova-my.sharepoint.com/:v:/r/personal/adrewer_villanova_edu/Documents/Recordings/Final%20Deliveries-%20SLICES-20251209_151202-Meeting%20Recording.mp4?csf=1&web=1&e=ph0vMt&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 
 ## Key User Stories
